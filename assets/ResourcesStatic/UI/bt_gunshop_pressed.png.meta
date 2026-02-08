@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "fceca1f0-68be-46be-af49-663421554c1c",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 145,
+  "height": 56,
+  "platformSettings": {},
+  "subMetas": {
+    "bt_gunshop_pressed": {
+      "ver": "1.0.4",
+      "uuid": "fc8ae11f-65f2-4e90-adb1-a143220c9245",
+      "rawTextureUuid": "fceca1f0-68be-46be-af49-663421554c1c",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 7,
+      "trimY": 2,
+      "width": 131,
+      "height": 52,
+      "rawWidth": 145,
+      "rawHeight": 56,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

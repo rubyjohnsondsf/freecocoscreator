@@ -1,0 +1,189 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "_068_shooting_sniper_beret",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 0.625,
+  "sample": 16,
+  "speed": 1,
+  "wrapMode": 1,
+  "curveData": {
+    "paths": {
+      "man": {
+        "comps": {
+          "cc.Sprite": {
+            "spriteFrame": [
+              {
+                "frame": 0,
+                "value": {
+                  "__uuid__": "eea51968-e229-4c3b-b9f2-5f906cfc563d"
+                }
+              },
+              {
+                "frame": 0.0625,
+                "value": {
+                  "__uuid__": "1d6aebed-2d0a-42ce-9e31-2f3b1f470356"
+                }
+              },
+              {
+                "frame": 0.125,
+                "value": {
+                  "__uuid__": "3c9556cc-8ae7-4a97-a3f7-1f9a0d7114d1"
+                }
+              },
+              {
+                "frame": 0.1875,
+                "value": {
+                  "__uuid__": "ade44db5-c614-4d69-9089-58cf9748ad07"
+                }
+              },
+              {
+                "frame": 0.25,
+                "value": {
+                  "__uuid__": "4013f7a8-91b0-4847-a6ee-140f50f7b6c1"
+                }
+              },
+              {
+                "frame": 0.3125,
+                "value": {
+                  "__uuid__": "79ed2506-29c5-45df-8d5c-4584356e8616"
+                }
+              },
+              {
+                "frame": 0.375,
+                "value": {
+                  "__uuid__": "764335cd-f687-4605-a4d7-4819c7bd808f"
+                }
+              },
+              {
+                "frame": 0.4375,
+                "value": {
+                  "__uuid__": "705d0b30-aeb2-4f19-8aac-1f421702a55d"
+                }
+              },
+              {
+                "frame": 0.5,
+                "value": {
+                  "__uuid__": "965ba50d-fa56-4385-876f-7fb0af41332d"
+                }
+              },
+              {
+                "frame": 0.5625,
+                "value": {
+                  "__uuid__": "662d7810-79e6-47bd-823d-bbd188a39302"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "collider": {
+        "props": {
+          "x": [
+            {
+              "frame": 0,
+              "value": -9.371
+            },
+            {
+              "frame": 0.0625,
+              "value": -6.339
+            },
+            {
+              "frame": 0.125,
+              "value": -5.872
+            },
+            {
+              "frame": 0.1875,
+              "value": -5.639
+            },
+            {
+              "frame": 0.25,
+              "value": -6.805
+            },
+            {
+              "frame": 0.3125,
+              "value": -7.272
+            },
+            {
+              "frame": 0.375,
+              "value": -6.805
+            },
+            {
+              "frame": 0.4375,
+              "value": -6.572
+            },
+            {
+              "frame": 0.5,
+              "value": -6.805
+            },
+            {
+              "frame": 0.5625,
+              "value": -7.272
+            }
+          ],
+          "y": [
+            {
+              "frame": 0,
+              "value": 11.613
+            },
+            {
+              "frame": 0.0625,
+              "value": 11.146
+            },
+            {
+              "frame": 0.125,
+              "value": 12.079
+            },
+            {
+              "frame": 0.1875,
+              "value": 12.779
+            },
+            {
+              "frame": 0.25,
+              "value": 13.712
+            },
+            {
+              "frame": 0.3125,
+              "value": 13.012
+            },
+            {
+              "frame": 0.375,
+              "value": 13.245
+            },
+            {
+              "frame": 0.4375,
+              "value": 13.478
+            },
+            {
+              "frame": 0.5,
+              "value": 12.778
+            },
+            {
+              "frame": 0.5625,
+              "value": 11.378
+            }
+          ]
+        }
+      }
+    },
+    "comps": {
+      "cc.Sprite": {
+        "spriteFrame": []
+      }
+    }
+  },
+  "events": [
+    {
+      "frame": 0.0625,
+      "func": "SNIPER_SHOOT_SELF",
+      "params": []
+    },
+    {
+      "frame": 0.0625,
+      "func": "emitAniEvent",
+      "params": [
+        "SNIPER_SHOOT"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "2c132c6f-cda3-4910-a6b4-f5545afc5be4",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 162,
+  "height": 210,
+  "platformSettings": {},
+  "subMetas": {
+    "heliport_layers_1024_01": {
+      "ver": "1.0.4",
+      "uuid": "0a43b2d5-f30d-4043-a87f-2eb7ab9d1b50",
+      "rawTextureUuid": "2c132c6f-cda3-4910-a6b4-f5545afc5be4",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 162,
+      "height": 210,
+      "rawWidth": 162,
+      "rawHeight": 210,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

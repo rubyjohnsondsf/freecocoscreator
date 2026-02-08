@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "6799b284-4212-40ac-a385-03cb44b55d0b",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 262,
+  "height": 94,
+  "platformSettings": {},
+  "subMetas": {
+    "car_kennedy_left": {
+      "ver": "1.0.4",
+      "uuid": "64bd1682-f2fe-419d-a006-73984c4795b8",
+      "rawTextureUuid": "6799b284-4212-40ac-a385-03cb44b55d0b",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 262,
+      "height": 94,
+      "rawWidth": 262,
+      "rawHeight": 94,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

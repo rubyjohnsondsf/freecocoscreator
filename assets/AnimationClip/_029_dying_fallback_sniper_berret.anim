@@ -1,0 +1,107 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "_029_dying_fallback_sniper_berret_1024",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 0.5833333333333334,
+  "sample": 24,
+  "speed": 1,
+  "wrapMode": 1,
+  "curveData": {
+    "paths": {
+      "man": {
+        "comps": {
+          "cc.Sprite": {
+            "spriteFrame": [
+              {
+                "frame": 0,
+                "value": {
+                  "__uuid__": "3c06af86-a6da-4351-b960-24a539469702"
+                }
+              },
+              {
+                "frame": 0.041666666666666664,
+                "value": {
+                  "__uuid__": "165dc707-3ec4-43cf-bdc2-59f9c188d286"
+                }
+              },
+              {
+                "frame": 0.08333333333333333,
+                "value": {
+                  "__uuid__": "0ecd8571-332d-4373-8ca9-a835aaed1e60"
+                }
+              },
+              {
+                "frame": 0.125,
+                "value": {
+                  "__uuid__": "7291c0b8-720e-44ce-85de-a9cea3b1cac8"
+                }
+              },
+              {
+                "frame": 0.16666666666666666,
+                "value": {
+                  "__uuid__": "3b5a59e4-9ec5-4569-a359-f029485d7aac"
+                }
+              },
+              {
+                "frame": 0.20833333333333334,
+                "value": {
+                  "__uuid__": "60a387c0-3174-4943-93e7-fa66fc9e44e2"
+                }
+              },
+              {
+                "frame": 0.25,
+                "value": {
+                  "__uuid__": "f68eeaca-c5e2-4993-9510-3e0bc6138c89"
+                }
+              },
+              {
+                "frame": 0.2916666666666667,
+                "value": {
+                  "__uuid__": "f440fda9-1337-4faa-b765-28ea86b733a2"
+                }
+              },
+              {
+                "frame": 0.3333333333333333,
+                "value": {
+                  "__uuid__": "141b8243-baa5-4522-9fc5-462b3fbf2133"
+                }
+              },
+              {
+                "frame": 0.375,
+                "value": {
+                  "__uuid__": "13fe6b4f-078c-42db-8ecf-ca2c3761a5ad"
+                }
+              },
+              {
+                "frame": 0.4166666666666667,
+                "value": {
+                  "__uuid__": "affeac84-b18c-4a9e-b166-c1e54b2fdf5c"
+                }
+              },
+              {
+                "frame": 0.4583333333333333,
+                "value": {
+                  "__uuid__": "2b470092-405a-42ff-95e4-dee3b0a96ad9"
+                }
+              },
+              {
+                "frame": 0.5,
+                "value": {
+                  "__uuid__": "da6ff522-5f6e-4726-9a05-0e5cc4795d7b"
+                }
+              },
+              {
+                "frame": 0.5416666666666666,
+                "value": {
+                  "__uuid__": "6a7c0c76-4095-4a79-bbd2-ef754e5f17c5"
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "events": []
+}

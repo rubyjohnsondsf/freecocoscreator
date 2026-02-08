@@ -1,0 +1,125 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "_092_walking_ak47",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 0.75,
+  "sample": 12,
+  "speed": 1,
+  "wrapMode": 2,
+  "curveData": {
+    "paths": {
+      "man": {
+        "comps": {
+          "cc.Sprite": {
+            "spriteFrame": [
+              {
+                "frame": 0,
+                "value": {
+                  "__uuid__": "e449efc2-dc67-43ea-a414-e119eaa2b80d"
+                }
+              },
+              {
+                "frame": 0.08333333333333333,
+                "value": {
+                  "__uuid__": "7d372158-ecf4-4b44-b95f-6abfb0386ff3"
+                }
+              },
+              {
+                "frame": 0.16666666666666666,
+                "value": {
+                  "__uuid__": "c60e1619-4b64-44aa-9e59-d1a94ea657bc"
+                }
+              },
+              {
+                "frame": 0.25,
+                "value": {
+                  "__uuid__": "32d92588-1b17-4be8-b9fa-2f87a4c5bfc7"
+                }
+              },
+              {
+                "frame": 0.3333333333333333,
+                "value": {
+                  "__uuid__": "82bc5c4d-1b36-46c8-8c4d-4881b1fd5ffc"
+                }
+              },
+              {
+                "frame": 0.4166666666666667,
+                "value": {
+                  "__uuid__": "f73833b3-8b40-4611-bfd2-5fe9d890448e"
+                }
+              },
+              {
+                "frame": 0.5,
+                "value": {
+                  "__uuid__": "690d8731-0096-4ce4-b421-ed9537d4c2d2"
+                }
+              },
+              {
+                "frame": 0.5833333333333334,
+                "value": {
+                  "__uuid__": "1204956b-ea0c-4e9c-8790-920b9a399be5"
+                }
+              },
+              {
+                "frame": 0.6666666666666666,
+                "value": {
+                  "__uuid__": "6d3ba638-3693-42df-9de5-fb4b59a4b232"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "collider": {
+        "props": {
+          "x": [
+            {
+              "frame": 0,
+              "value": -7.338
+            }
+          ],
+          "y": [
+            {
+              "frame": 0,
+              "value": 31.275
+            },
+            {
+              "frame": 0.08333333333333333,
+              "value": 33.716
+            },
+            {
+              "frame": 0.16666666666666666,
+              "value": 35.111
+            },
+            {
+              "frame": 0.25,
+              "value": 34.239
+            },
+            {
+              "frame": 0.3333333333333333,
+              "value": 31.275
+            },
+            {
+              "frame": 0.4166666666666667,
+              "value": 34.064
+            },
+            {
+              "frame": 0.5,
+              "value": 34.936
+            },
+            {
+              "frame": 0.5833333333333334,
+              "value": 33.018
+            },
+            {
+              "frame": 0.6666666666666666,
+              "value": 31.275
+            }
+          ]
+        }
+      }
+    }
+  },
+  "events": []
+}

@@ -1,0 +1,74 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "hit",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 0.4,
+  "sample": 10,
+  "speed": 1,
+  "wrapMode": 1,
+  "curveData": {
+    "comps": {
+      "cc.Sprite": {
+        "spriteFrame": [
+          {
+            "frame": 0,
+            "value": {
+              "__uuid__": "e9f4173f-26d4-4a3f-a6c9-57196409ad73"
+            }
+          },
+          {
+            "frame": 0.1,
+            "value": {
+              "__uuid__": "596974dc-97e9-406a-a864-610f32c4cbf9"
+            }
+          },
+          {
+            "frame": 0.2,
+            "value": {
+              "__uuid__": "c8b51aec-5591-4038-8df9-398ad7268028"
+            }
+          },
+          {
+            "frame": 0.3,
+            "value": {
+              "__uuid__": "b7e63de0-6639-4125-b597-cbdd8cbbdd89"
+            }
+          }
+        ]
+      }
+    },
+    "props": {
+      "x": [
+        {
+          "frame": 0,
+          "value": 0
+        },
+        {
+          "frame": 0.1,
+          "value": -4
+        },
+        {
+          "frame": 0.2,
+          "value": -7
+        },
+        {
+          "frame": 0.3,
+          "value": 0
+        }
+      ],
+      "y": [
+        {
+          "frame": 0,
+          "value": 0,
+          "curve": "constant"
+        },
+        {
+          "frame": 0.3,
+          "value": 4
+        }
+      ]
+    }
+  },
+  "events": []
+}

@@ -1,0 +1,65 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "exclamation",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 0.175,
+  "sample": 40,
+  "speed": 1,
+  "wrapMode": 0,
+  "curveData": {
+    "comps": {
+      "cc.Sprite": {
+        "spriteFrame": [
+          {
+            "frame": 0,
+            "value": {
+              "__uuid__": "33e8a893-822b-453a-96ce-95565a845c37"
+            }
+          },
+          {
+            "frame": 0.025,
+            "value": {
+              "__uuid__": "590b2115-5655-4cc7-b756-82d2a54746ab"
+            }
+          },
+          {
+            "frame": 0.05,
+            "value": {
+              "__uuid__": "5840c733-50cc-4737-afd8-d93a80f754bd"
+            }
+          },
+          {
+            "frame": 0.075,
+            "value": {
+              "__uuid__": "a2e00dca-197c-46e1-b43e-90699959af75"
+            }
+          },
+          {
+            "frame": 0.1,
+            "value": {
+              "__uuid__": "5840c733-50cc-4737-afd8-d93a80f754bd"
+            }
+          },
+          {
+            "frame": 0.125,
+            "value": {
+              "__uuid__": "590b2115-5655-4cc7-b756-82d2a54746ab"
+            }
+          },
+          {
+            "frame": 0.15,
+            "value": {
+              "__uuid__": "33e8a893-822b-453a-96ce-95565a845c37"
+            }
+          }
+        ]
+      }
+    },
+    "props": {
+      "x": [],
+      "y": []
+    }
+  },
+  "events": []
+}

@@ -1,0 +1,137 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "_036_dying_knees_lincoln_spectator_1024",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 0.7916666666666666,
+  "sample": 24,
+  "speed": 1,
+  "wrapMode": 1,
+  "curveData": {
+    "paths": {
+      "man": {
+        "comps": {
+          "cc.Sprite": {
+            "spriteFrame": [
+              {
+                "frame": 0,
+                "value": {
+                  "__uuid__": "356fda1b-ffe5-4bc5-b125-e25ae576ef59"
+                }
+              },
+              {
+                "frame": 0.041666666666666664,
+                "value": {
+                  "__uuid__": "ba338f94-b53d-4469-ae57-3e1ae9664e15"
+                }
+              },
+              {
+                "frame": 0.08333333333333333,
+                "value": {
+                  "__uuid__": "7cf1e7ba-1a89-4794-8fb4-b28741741d63"
+                }
+              },
+              {
+                "frame": 0.125,
+                "value": {
+                  "__uuid__": "2900c0c8-e80a-4814-a665-7c7dfde4dd16"
+                }
+              },
+              {
+                "frame": 0.16666666666666666,
+                "value": {
+                  "__uuid__": "f84a603e-3e71-4437-90d2-46600a000ab4"
+                }
+              },
+              {
+                "frame": 0.20833333333333334,
+                "value": {
+                  "__uuid__": "2b70cb57-7325-4b1b-8008-abf1618ba84b"
+                }
+              },
+              {
+                "frame": 0.25,
+                "value": {
+                  "__uuid__": "cea3ab33-79bc-48b7-bee3-fdb5b3a52aae"
+                }
+              },
+              {
+                "frame": 0.2916666666666667,
+                "value": {
+                  "__uuid__": "2f16a709-0f0f-4fb3-adb9-ab638e551d68"
+                }
+              },
+              {
+                "frame": 0.3333333333333333,
+                "value": {
+                  "__uuid__": "3890f001-aa0f-4993-a8a1-d682fab7f65d"
+                }
+              },
+              {
+                "frame": 0.375,
+                "value": {
+                  "__uuid__": "b948b8de-278c-4cdc-a78f-d34e655081c9"
+                }
+              },
+              {
+                "frame": 0.4166666666666667,
+                "value": {
+                  "__uuid__": "45276bc7-c48f-4697-8ae8-7c229ee5eed5"
+                }
+              },
+              {
+                "frame": 0.4583333333333333,
+                "value": {
+                  "__uuid__": "87e387f0-44fb-4276-a465-7c05d4289933"
+                }
+              },
+              {
+                "frame": 0.5,
+                "value": {
+                  "__uuid__": "16e82f60-a16a-4e1a-b781-4834082aa62d"
+                }
+              },
+              {
+                "frame": 0.5416666666666666,
+                "value": {
+                  "__uuid__": "1373ce7f-81d1-4a95-a720-37bd7e0aea36"
+                }
+              },
+              {
+                "frame": 0.5833333333333334,
+                "value": {
+                  "__uuid__": "46d4e43e-f3cb-476f-9bcc-17e34ef88947"
+                }
+              },
+              {
+                "frame": 0.625,
+                "value": {
+                  "__uuid__": "9150755d-c985-48fa-9567-c2f8294298e6"
+                }
+              },
+              {
+                "frame": 0.6666666666666666,
+                "value": {
+                  "__uuid__": "10cdd85f-58b0-480b-80b3-d22c58396e33"
+                }
+              },
+              {
+                "frame": 0.7083333333333334,
+                "value": {
+                  "__uuid__": "9ece606c-6c24-416f-94c9-6d53e55eb52c"
+                }
+              },
+              {
+                "frame": 0.75,
+                "value": {
+                  "__uuid__": "f344dad6-3486-4272-8e63-467adb10db99"
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "events": []
+}

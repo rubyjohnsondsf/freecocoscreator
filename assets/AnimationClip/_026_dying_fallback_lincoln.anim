@@ -1,0 +1,137 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "_026_dying_fallback_lincoln_1024",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 0.7916666666666666,
+  "sample": 24,
+  "speed": 1,
+  "wrapMode": 1,
+  "curveData": {
+    "paths": {
+      "man": {
+        "comps": {
+          "cc.Sprite": {
+            "spriteFrame": [
+              {
+                "frame": 0,
+                "value": {
+                  "__uuid__": "3acf708d-5835-46c8-89f1-900d302576bf"
+                }
+              },
+              {
+                "frame": 0.041666666666666664,
+                "value": {
+                  "__uuid__": "2287cb9c-c333-46e2-a4f4-b7593148c329"
+                }
+              },
+              {
+                "frame": 0.08333333333333333,
+                "value": {
+                  "__uuid__": "363357d2-f095-4e8c-bde3-b2507e2b9e1c"
+                }
+              },
+              {
+                "frame": 0.125,
+                "value": {
+                  "__uuid__": "e592a23d-a4ca-467f-9d59-51956222a080"
+                }
+              },
+              {
+                "frame": 0.16666666666666666,
+                "value": {
+                  "__uuid__": "d2260919-8fcc-4431-be37-27a77f80e65e"
+                }
+              },
+              {
+                "frame": 0.20833333333333334,
+                "value": {
+                  "__uuid__": "9cc3e608-e54f-4e11-86aa-257252f3bf7d"
+                }
+              },
+              {
+                "frame": 0.25,
+                "value": {
+                  "__uuid__": "b272d81d-e600-48e7-a6dc-e6bcfe84d34c"
+                }
+              },
+              {
+                "frame": 0.2916666666666667,
+                "value": {
+                  "__uuid__": "2cd9bad1-520e-49ff-9617-56593bbb1477"
+                }
+              },
+              {
+                "frame": 0.3333333333333333,
+                "value": {
+                  "__uuid__": "2a87ad4f-5983-41a3-be43-30c5d7ea2eee"
+                }
+              },
+              {
+                "frame": 0.375,
+                "value": {
+                  "__uuid__": "0c7173b2-1f77-4ffa-b04e-8a2e454b15df"
+                }
+              },
+              {
+                "frame": 0.4166666666666667,
+                "value": {
+                  "__uuid__": "999decff-551e-4bcb-abca-3b1123433ae7"
+                }
+              },
+              {
+                "frame": 0.4583333333333333,
+                "value": {
+                  "__uuid__": "8719febe-e7bb-492e-9421-900e74797405"
+                }
+              },
+              {
+                "frame": 0.5,
+                "value": {
+                  "__uuid__": "05038bd7-aea3-40fd-b3aa-9d8d69b7edca"
+                }
+              },
+              {
+                "frame": 0.5416666666666666,
+                "value": {
+                  "__uuid__": "352e7f35-87de-4aed-94b2-863b885b61fd"
+                }
+              },
+              {
+                "frame": 0.5833333333333334,
+                "value": {
+                  "__uuid__": "ef34f8ad-03ed-4143-8c22-8905f618bfa7"
+                }
+              },
+              {
+                "frame": 0.625,
+                "value": {
+                  "__uuid__": "faf9c9a2-636c-45fd-ab91-42ebb60c26e9"
+                }
+              },
+              {
+                "frame": 0.6666666666666666,
+                "value": {
+                  "__uuid__": "54228bc9-285f-4f51-9aa6-222dd2761fa9"
+                }
+              },
+              {
+                "frame": 0.7083333333333334,
+                "value": {
+                  "__uuid__": "65572ea9-02e1-4d56-a259-8b88cf14fe92"
+                }
+              },
+              {
+                "frame": 0.75,
+                "value": {
+                  "__uuid__": "1a46360c-08c4-4044-ba59-afa044cf53c3"
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "events": []
+}

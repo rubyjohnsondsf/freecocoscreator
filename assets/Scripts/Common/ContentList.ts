@@ -1,0 +1,32 @@
+export const CONTENT_LIST = {
+    title: {
+        silenceNeed: '本关卡需要带有 消音&刻度 的武器',
+        distanceWindNeed: '本关卡需要带有 刻度 的武器',
+        bothNeed: '本关卡需要带有 消音&刻度 的武器',
+        notOpen: '暂未开放，敬请期待！',
+        moreLevel: '更多关卡即将面世，敬请期待！',
+        notUnlock: '第 {{ level }} 节未解锁',
+        getEnergyFull: '体力已补满！',
+        getEnergyFail: '请分享到群',
+        getEnergySuccess: '获得 {{ param }} 点体力',
+        getCoinFail: '请分享到群',
+        getCoinSuccess: '获得 {{ param }} 金币',
+        videoPlayFail: '请完整观看视频获得奖励',
+        unlockEndlessSuccess: '无限进攻已解锁！',
+        getEndlessCoins: '获得金币{{ coin }}',
+        getNewGun: '获得新枪{{ name }}',
+        energyFullChance: '恭喜获得一次补满体力的机会！',
+        chapterIsLock: '请先完成章节《{{ chapter }}》',
+    },
+    label: {
+        distance: '距离：{{ distance }}m',
+        wind: '风速：{{ wind }}',
+        timeLimit: '{{ time }} 秒内完成',
+        killNum: '杀敌数：{{ num }}',
+        chapterNum: '第{{ number }}章',
+        chapterName: '《{{ name }}》',
+        levelNum: '第 {{ number }} 节',
+        chapterProcess: '进度：{{ complete }}/{{ total }}',
+        chapterComplete: '已完结',
+    }
+}

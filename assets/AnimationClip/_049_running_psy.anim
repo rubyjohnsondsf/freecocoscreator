@@ -1,0 +1,140 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "_049_running_psy",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 0.3333333333333333,
+  "sample": 24,
+  "speed": 1,
+  "wrapMode": 2,
+  "curveData": {
+    "paths": {
+      "man": {
+        "comps": {
+          "cc.Sprite": {
+            "spriteFrame": [
+              {
+                "frame": 0,
+                "value": {
+                  "__uuid__": "15a16cd6-97b4-42fd-bff3-a468adbe9de6"
+                }
+              },
+              {
+                "frame": 0.041666666666666664,
+                "value": {
+                  "__uuid__": "7f78d770-7064-4b5d-b3fd-9f1d1c9e518a"
+                }
+              },
+              {
+                "frame": 0.08333333333333333,
+                "value": {
+                  "__uuid__": "b7455e99-b1e0-4a8e-bd47-8b22a33f8b41"
+                }
+              },
+              {
+                "frame": 0.125,
+                "value": {
+                  "__uuid__": "291dab5e-611f-4e77-b7d6-052feb6c9c02"
+                }
+              },
+              {
+                "frame": 0.16666666666666666,
+                "value": {
+                  "__uuid__": "2f409066-e34c-476e-b37f-4e52e2ed7aef"
+                }
+              },
+              {
+                "frame": 0.20833333333333334,
+                "value": {
+                  "__uuid__": "1eec9989-8af5-4d4d-b29f-a500838251b8"
+                }
+              },
+              {
+                "frame": 0.25,
+                "value": {
+                  "__uuid__": "2bef91a5-d220-433e-82ec-4e0293d48ec0"
+                }
+              },
+              {
+                "frame": 0.2916666666666667,
+                "value": {
+                  "__uuid__": "ceb76736-56af-449e-a831-b4a5b7b76c33"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "collider": {
+        "props": {
+          "x": [
+            {
+              "frame": 0,
+              "value": -25.502
+            },
+            {
+              "frame": 0.041666666666666664,
+              "value": -26.023
+            },
+            {
+              "frame": 0.08333333333333333,
+              "value": -25.762
+            },
+            {
+              "frame": 0.125,
+              "value": -25.632,
+              "curve": "constant"
+            },
+            {
+              "frame": 0.20833333333333334,
+              "value": -25.893
+            },
+            {
+              "frame": 0.25,
+              "value": -25.763
+            },
+            {
+              "frame": 0.2916666666666667,
+              "value": -25.372
+            }
+          ],
+          "y": [
+            {
+              "frame": 0,
+              "value": 27.463
+            },
+            {
+              "frame": 0.041666666666666664,
+              "value": 26.29
+            },
+            {
+              "frame": 0.08333333333333333,
+              "value": 27.202
+            },
+            {
+              "frame": 0.125,
+              "value": 28.896
+            },
+            {
+              "frame": 0.16666666666666666,
+              "value": 27.332
+            },
+            {
+              "frame": 0.20833333333333334,
+              "value": 26.29
+            },
+            {
+              "frame": 0.25,
+              "value": 27.854
+            },
+            {
+              "frame": 0.2916666666666667,
+              "value": 28.636
+            }
+          ]
+        }
+      }
+    }
+  },
+  "events": []
+}

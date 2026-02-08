@@ -1,0 +1,246 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "_056_woman_psicose",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 0.7916666666666666,
+  "sample": 24,
+  "speed": 1,
+  "wrapMode": 2,
+  "curveData": {
+    "paths": {
+      "man": {
+        "comps": {
+          "cc.Sprite": {
+            "spriteFrame": [
+              {
+                "frame": 0,
+                "value": {
+                  "__uuid__": "baaf37d2-d01a-44bc-9bc3-67b144a5829a"
+                }
+              },
+              {
+                "frame": 0.041666666666666664,
+                "value": {
+                  "__uuid__": "586edf57-4e35-4e18-83bc-a57d802ba15e"
+                }
+              },
+              {
+                "frame": 0.08333333333333333,
+                "value": {
+                  "__uuid__": "c6e44799-b529-44f6-87cc-430e25a21376"
+                }
+              },
+              {
+                "frame": 0.125,
+                "value": {
+                  "__uuid__": "90087319-db19-43f7-9243-dc1ab5bac00a"
+                }
+              },
+              {
+                "frame": 0.16666666666666666,
+                "value": {
+                  "__uuid__": "e1c2858c-0762-4151-a96d-d267347d52c3"
+                }
+              },
+              {
+                "frame": 0.20833333333333334,
+                "value": {
+                  "__uuid__": "a2f72c44-fc77-474b-9654-b24864d3f955"
+                }
+              },
+              {
+                "frame": 0.25,
+                "value": {
+                  "__uuid__": "6a3696d4-bbaf-4730-8d18-cc4cd0488f81"
+                }
+              },
+              {
+                "frame": 0.2916666666666667,
+                "value": {
+                  "__uuid__": "8bb1166e-ee1e-401e-b1a1-dcba07d3867a"
+                }
+              },
+              {
+                "frame": 0.3333333333333333,
+                "value": {
+                  "__uuid__": "796b90ac-03d8-4af6-9477-b29abb3cd08e"
+                }
+              },
+              {
+                "frame": 0.375,
+                "value": {
+                  "__uuid__": "c61aa4fa-4b05-48c8-83fe-cc033921739c"
+                }
+              },
+              {
+                "frame": 0.4166666666666667,
+                "value": {
+                  "__uuid__": "6c3b2c5f-1c72-4017-be02-5c269fa20e64"
+                }
+              },
+              {
+                "frame": 0.4583333333333333,
+                "value": {
+                  "__uuid__": "c0ba6bc2-40f9-4a1d-b249-b6cfcffecf29"
+                }
+              },
+              {
+                "frame": 0.5,
+                "value": {
+                  "__uuid__": "47bdc02d-0941-470d-8347-b9affe71da04"
+                }
+              },
+              {
+                "frame": 0.5416666666666666,
+                "value": {
+                  "__uuid__": "5dafbb87-b6b7-44e5-9907-1eae7ad8e269"
+                }
+              },
+              {
+                "frame": 0.5833333333333334,
+                "value": {
+                  "__uuid__": "14ea0a88-6e1f-4d3a-9c11-da9294e0223c"
+                }
+              },
+              {
+                "frame": 0.625,
+                "value": {
+                  "__uuid__": "f13ed779-cb4a-41b0-b1ce-a3f2cbcf803c"
+                }
+              },
+              {
+                "frame": 0.6666666666666666,
+                "value": {
+                  "__uuid__": "2ae5c1f4-5ec1-40d0-b8eb-f59dcaffb6e7"
+                }
+              },
+              {
+                "frame": 0.7083333333333334,
+                "value": {
+                  "__uuid__": "1f053e43-b5f1-4b54-a3c5-dfe03f1257a2"
+                }
+              },
+              {
+                "frame": 0.75,
+                "value": {
+                  "__uuid__": "f8c671ba-835f-454a-8328-277f824dbc47"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "collider": {
+        "props": {
+          "x": [
+            {
+              "frame": 0,
+              "value": 3.123
+            },
+            {
+              "frame": 0.041666666666666664,
+              "value": 3.646
+            },
+            {
+              "frame": 0.08333333333333333,
+              "value": 4.518
+            },
+            {
+              "frame": 0.125,
+              "value": 5.738
+            },
+            {
+              "frame": 0.16666666666666666,
+              "value": 6.435
+            },
+            {
+              "frame": 0.20833333333333334,
+              "value": 7.132
+            },
+            {
+              "frame": 0.25,
+              "value": 7.306
+            },
+            {
+              "frame": 0.2916666666666667,
+              "value": 8.003,
+              "curve": "constant"
+            },
+            {
+              "frame": 0.4166666666666667,
+              "value": 7.654
+            },
+            {
+              "frame": 0.4583333333333333,
+              "value": 6.782
+            },
+            {
+              "frame": 0.5,
+              "value": 5.91
+            },
+            {
+              "frame": 0.5416666666666666,
+              "value": 4.864,
+              "curve": "constant"
+            },
+            {
+              "frame": 0.6666666666666666,
+              "value": 4.167
+            },
+            {
+              "frame": 0.7083333333333334,
+              "value": 3.818
+            },
+            {
+              "frame": 0.75,
+              "value": 3.469
+            }
+          ],
+          "y": [
+            {
+              "frame": 0,
+              "value": 35.111,
+              "curve": "constant"
+            },
+            {
+              "frame": 0.20833333333333334,
+              "value": 34.937
+            },
+            {
+              "frame": 0.25,
+              "value": 34.763
+            },
+            {
+              "frame": 0.2916666666666667,
+              "value": 34.414
+            },
+            {
+              "frame": 0.3333333333333333,
+              "value": 34.065,
+              "curve": "constant"
+            },
+            {
+              "frame": 0.4166666666666667,
+              "value": 34.414
+            },
+            {
+              "frame": 0.4583333333333333,
+              "value": 34.588
+            },
+            {
+              "frame": 0.5,
+              "value": 35.111,
+              "curve": "constant"
+            },
+            {
+              "frame": 0.6666666666666666,
+              "value": 35.46
+            }
+          ]
+        }
+      }
+    }
+  },
+  "events": []
+}

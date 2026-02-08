@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "2306f649-3ab7-467c-9c9f-25ea571b4839",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 1024,
+  "height": 1024,
+  "platformSettings": {},
+  "subMetas": {
+    "psicose_cortina_1024": {
+      "ver": "1.0.4",
+      "uuid": "9534c833-5a1b-46b7-9022-b157fbc54ed9",
+      "rawTextureUuid": "2306f649-3ab7-467c-9c9f-25ea571b4839",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 43.5,
+      "offsetY": -60,
+      "trimX": 522,
+      "trimY": 539,
+      "width": 67,
+      "height": 66,
+      "rawWidth": 1024,
+      "rawHeight": 1024,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

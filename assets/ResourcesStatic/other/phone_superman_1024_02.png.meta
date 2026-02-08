@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "8dcd6d51-2039-4fd6-bbee-65e4e0c58a9c",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 14,
+  "height": 127,
+  "platformSettings": {},
+  "subMetas": {
+    "phone_superman_1024_02": {
+      "ver": "1.0.4",
+      "uuid": "c3652c77-1682-4808-95a8-6f65a77d816b",
+      "rawTextureUuid": "8dcd6d51-2039-4fd6-bbee-65e4e0c58a9c",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 14,
+      "height": 127,
+      "rawWidth": 14,
+      "rawHeight": 127,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

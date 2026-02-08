@@ -1,0 +1,131 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "_015_car_dying_1024",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 0.75,
+  "sample": 24,
+  "speed": 1,
+  "wrapMode": 1,
+  "curveData": {
+    "paths": {
+      "man": {
+        "comps": {
+          "cc.Sprite": {
+            "spriteFrame": [
+              {
+                "frame": 0,
+                "value": {
+                  "__uuid__": "22ae5f0b-050b-4357-b50d-472b5fa04b13"
+                }
+              },
+              {
+                "frame": 0.041666666666666664,
+                "value": {
+                  "__uuid__": "612cbef9-f682-4eca-a535-71f527068c43"
+                }
+              },
+              {
+                "frame": 0.08333333333333333,
+                "value": {
+                  "__uuid__": "5b74746a-8a06-421a-ba1f-25e05ea32696"
+                }
+              },
+              {
+                "frame": 0.125,
+                "value": {
+                  "__uuid__": "0a8d2604-1a5d-4325-af41-b1b83bcc0c81"
+                }
+              },
+              {
+                "frame": 0.16666666666666666,
+                "value": {
+                  "__uuid__": "d1431588-7dea-4ba0-88f3-c8a0eeb6cb90"
+                }
+              },
+              {
+                "frame": 0.20833333333333334,
+                "value": {
+                  "__uuid__": "610091e8-2d16-4b6d-9ba0-b772e6bc8037"
+                }
+              },
+              {
+                "frame": 0.25,
+                "value": {
+                  "__uuid__": "93693598-7f70-4ec2-8a70-0b8f4b186207"
+                }
+              },
+              {
+                "frame": 0.2916666666666667,
+                "value": {
+                  "__uuid__": "05da4271-5816-4e45-b8e9-d195a3b3ab8a"
+                }
+              },
+              {
+                "frame": 0.3333333333333333,
+                "value": {
+                  "__uuid__": "7b5f4ead-5b5c-4523-b6f1-6fab7eded1a0"
+                }
+              },
+              {
+                "frame": 0.375,
+                "value": {
+                  "__uuid__": "c3cfbd5a-a88c-4f45-a66c-f4c5952c9464"
+                }
+              },
+              {
+                "frame": 0.4166666666666667,
+                "value": {
+                  "__uuid__": "2cf4b72c-536b-4e62-b189-501046c49be0"
+                }
+              },
+              {
+                "frame": 0.4583333333333333,
+                "value": {
+                  "__uuid__": "d3d2fbe2-49f8-47ed-8b8c-abfca55ec452"
+                }
+              },
+              {
+                "frame": 0.5,
+                "value": {
+                  "__uuid__": "0dd1c175-f085-421d-b167-8cf17e42d88f"
+                }
+              },
+              {
+                "frame": 0.5416666666666666,
+                "value": {
+                  "__uuid__": "9d772b7b-5cfd-48bc-a268-2993dbdf7191"
+                }
+              },
+              {
+                "frame": 0.5833333333333334,
+                "value": {
+                  "__uuid__": "f608ee5c-fad2-48fe-af13-19513724ac12"
+                }
+              },
+              {
+                "frame": 0.625,
+                "value": {
+                  "__uuid__": "71a7b4f6-27d6-43f8-ba80-0c49ada8a417"
+                }
+              },
+              {
+                "frame": 0.6666666666666666,
+                "value": {
+                  "__uuid__": "aff162aa-641b-47af-99a2-f1d5186c4d8d"
+                }
+              },
+              {
+                "frame": 0.7083333333333334,
+                "value": {
+                  "__uuid__": "3e51a372-3b2c-4dec-ab97-e033e18b67b1"
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "events": []
+}

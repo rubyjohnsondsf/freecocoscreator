@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "1e4db7ca-0c33-498c-a90d-1fc5e6753c29",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 84,
+  "height": 156,
+  "platformSettings": {},
+  "subMetas": {
+    "phonebooth_layers_1024_02": {
+      "ver": "1.0.4",
+      "uuid": "01a0b8ca-3d5d-4f8a-8163-01e10a0e4d03",
+      "rawTextureUuid": "1e4db7ca-0c33-498c-a90d-1fc5e6753c29",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 84,
+      "height": 156,
+      "rawWidth": 84,
+      "rawHeight": 156,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

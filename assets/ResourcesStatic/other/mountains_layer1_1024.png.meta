@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "9e2bb7f6-a3ba-4d31-b5a3-4cedd6e17483",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 1024,
+  "height": 1024,
+  "platformSettings": {},
+  "subMetas": {
+    "mountains_layer1_1024": {
+      "ver": "1.0.4",
+      "uuid": "10b46ce3-e8a6-4915-98be-5459325bbd1c",
+      "rawTextureUuid": "9e2bb7f6-a3ba-4d31-b5a3-4cedd6e17483",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": -223,
+      "offsetY": 298,
+      "trimX": 93,
+      "trimY": 140,
+      "width": 392,
+      "height": 148,
+      "rawWidth": 1024,
+      "rawHeight": 1024,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

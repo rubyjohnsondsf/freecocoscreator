@@ -1,0 +1,157 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "_65_walking_ak47_south",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 0.9,
+  "sample": 10,
+  "speed": 1,
+  "wrapMode": 2,
+  "curveData": {
+    "paths": {
+      "man": {
+        "comps": {
+          "cc.Sprite": {
+            "spriteFrame": [
+              {
+                "frame": 0,
+                "value": {
+                  "__uuid__": "b7cda7f3-5863-4d1b-bec7-10fa6b34d4e2"
+                }
+              },
+              {
+                "frame": 0.1,
+                "value": {
+                  "__uuid__": "932f024a-a8be-4644-a9bf-521d6268ba7c"
+                }
+              },
+              {
+                "frame": 0.2,
+                "value": {
+                  "__uuid__": "84d48edf-2e6e-4b1c-b038-dc01b8629227"
+                }
+              },
+              {
+                "frame": 0.3,
+                "value": {
+                  "__uuid__": "dd5bf77f-f7b5-4edb-b62f-9d95e322e80c"
+                }
+              },
+              {
+                "frame": 0.4,
+                "value": {
+                  "__uuid__": "8287e771-e11a-49fb-88b5-bc3cdb5b3b33"
+                }
+              },
+              {
+                "frame": 0.5,
+                "value": {
+                  "__uuid__": "f60fa96a-05ad-4ba6-af8e-38253c5d3131"
+                }
+              },
+              {
+                "frame": 0.6,
+                "value": {
+                  "__uuid__": "95bd1580-e162-4e11-8e1c-68a9f3d0950d"
+                }
+              },
+              {
+                "frame": 0.7,
+                "value": {
+                  "__uuid__": "76ada5ec-ef1a-4a2a-9384-94c3a8cc3ba4"
+                }
+              },
+              {
+                "frame": 0.8,
+                "value": {
+                  "__uuid__": "353dd9c7-857d-4351-999c-7f72448df6f4"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "collider": {
+        "props": {
+          "x": [
+            {
+              "frame": 0,
+              "value": 0.426
+            },
+            {
+              "frame": 0.1,
+              "value": 1.826
+            },
+            {
+              "frame": 0.2,
+              "value": 2.293
+            },
+            {
+              "frame": 0.3,
+              "value": 1.826
+            },
+            {
+              "frame": 0.4,
+              "value": 0.893
+            },
+            {
+              "frame": 0.5,
+              "value": 0.193
+            },
+            {
+              "frame": 0.6,
+              "value": -0.274
+            },
+            {
+              "frame": 0.7,
+              "value": -0.041
+            },
+            {
+              "frame": 0.8,
+              "value": 1.125
+            }
+          ],
+          "y": [
+            {
+              "frame": 0,
+              "value": 26.775
+            },
+            {
+              "frame": 0.1,
+              "value": 29.807
+            },
+            {
+              "frame": 0.2,
+              "value": 30.507
+            },
+            {
+              "frame": 0.3,
+              "value": 29.574
+            },
+            {
+              "frame": 0.4,
+              "value": 26.775
+            },
+            {
+              "frame": 0.5,
+              "value": 29.574
+            },
+            {
+              "frame": 0.6,
+              "value": 30.507
+            },
+            {
+              "frame": 0.7,
+              "value": 28.641
+            },
+            {
+              "frame": 0.8,
+              "value": 26.775
+            }
+          ]
+        }
+      }
+    }
+  },
+  "events": []
+}

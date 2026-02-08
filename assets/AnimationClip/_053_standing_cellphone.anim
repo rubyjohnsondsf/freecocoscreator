@@ -1,0 +1,268 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "_053_standing_cellphone",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 2.875,
+  "sample": 16,
+  "speed": 1,
+  "wrapMode": 2,
+  "curveData": {
+    "paths": {
+      "man": {
+        "comps": {
+          "cc.Sprite": {
+            "spriteFrame": [
+              {
+                "frame": 0,
+                "value": {
+                  "__uuid__": "fae8c1f3-b4b6-4c44-a755-b6f464c39d7d"
+                }
+              },
+              {
+                "frame": 1.25,
+                "value": {
+                  "__uuid__": "1bb75a49-3f78-495f-b294-bcecc819f8e5"
+                }
+              },
+              {
+                "frame": 1.3125,
+                "value": {
+                  "__uuid__": "cecebe62-b208-4556-ab56-39cdfd9e2341"
+                }
+              },
+              {
+                "frame": 1.375,
+                "value": {
+                  "__uuid__": "2a7326a8-6116-46ce-91a3-748032702d74"
+                }
+              },
+              {
+                "frame": 1.4375,
+                "value": {
+                  "__uuid__": "d4a8924e-cdfb-41c6-8f88-2b2bf364e03e"
+                }
+              },
+              {
+                "frame": 1.5,
+                "value": {
+                  "__uuid__": "64175b36-777d-475b-a379-046083e1efd2"
+                }
+              },
+              {
+                "frame": 1.5625,
+                "value": {
+                  "__uuid__": "8c87e009-3782-4ea2-bd88-0b7fc3b511b6"
+                }
+              },
+              {
+                "frame": 2.0625,
+                "value": {
+                  "__uuid__": "84f3ce51-5c5a-40a3-8352-e3db49992c10"
+                }
+              },
+              {
+                "frame": 2.125,
+                "value": {
+                  "__uuid__": "2b6cf292-a1e1-4cb2-96ec-971beff57ab0"
+                }
+              },
+              {
+                "frame": 2.1875,
+                "value": {
+                  "__uuid__": "3eba2c9c-7326-4ebc-bac5-473b9de68673"
+                }
+              },
+              {
+                "frame": 2.25,
+                "value": {
+                  "__uuid__": "3d8b1339-1479-4584-98aa-b5608eeeb284"
+                }
+              },
+              {
+                "frame": 2.3125,
+                "value": {
+                  "__uuid__": "8bd48009-9d69-4efb-a911-20f282f51487"
+                }
+              },
+              {
+                "frame": 2.375,
+                "value": {
+                  "__uuid__": "0a02ce88-f882-42a6-a413-a7b41cbf9bba"
+                }
+              },
+              {
+                "frame": 2.4375,
+                "value": {
+                  "__uuid__": "80d211e3-de7f-4885-b1aa-1b5cb8ae7a7c"
+                }
+              },
+              {
+                "frame": 2.5,
+                "value": {
+                  "__uuid__": "430b6d32-a2e3-42f8-871c-4971c30e7551"
+                }
+              },
+              {
+                "frame": 2.5625,
+                "value": {
+                  "__uuid__": "1007f835-6394-4027-9ff7-0499836d96be"
+                }
+              },
+              {
+                "frame": 2.625,
+                "value": {
+                  "__uuid__": "4950f6d3-4cc2-4786-9060-9f3bbf5df6ae"
+                }
+              },
+              {
+                "frame": 2.6875,
+                "value": {
+                  "__uuid__": "f52d468f-1829-4e31-a00f-95420fb397aa"
+                }
+              },
+              {
+                "frame": 2.75,
+                "value": {
+                  "__uuid__": "a6211381-45be-46d6-97cd-de2150846cb3"
+                }
+              },
+              {
+                "frame": 2.8125,
+                "value": {
+                  "__uuid__": "fb8761ce-4136-4ef3-82d4-cb14d2abf458"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "collider": {
+        "props": {
+          "x": [
+            {
+              "frame": 0,
+              "value": -6.572,
+              "curve": "constant"
+            },
+            {
+              "frame": 1.25,
+              "value": -5.872
+            },
+            {
+              "frame": 1.3125,
+              "value": -6.572
+            },
+            {
+              "frame": 1.375,
+              "value": -11.937
+            },
+            {
+              "frame": 1.4375,
+              "value": -21.034
+            },
+            {
+              "frame": 1.5,
+              "value": -24.3
+            },
+            {
+              "frame": 1.5625,
+              "value": -25,
+              "curve": "constant"
+            },
+            {
+              "frame": 2.3125,
+              "value": -24.767
+            },
+            {
+              "frame": 2.375,
+              "value": -24.067
+            },
+            {
+              "frame": 2.4375,
+              "value": -23.367
+            },
+            {
+              "frame": 2.5,
+              "value": -22.9
+            },
+            {
+              "frame": 2.5625,
+              "value": -27.099
+            },
+            {
+              "frame": 2.625,
+              "value": -29.432
+            },
+            {
+              "frame": 2.6875,
+              "value": -26.633
+            },
+            {
+              "frame": 2.75,
+              "value": -15.437
+            },
+            {
+              "frame": 2.8125,
+              "value": -7.04
+            }
+          ],
+          "y": [
+            {
+              "frame": 0,
+              "value": 34.006,
+              "curve": "constant"
+            },
+            {
+              "frame": 1.25,
+              "value": 33.539
+            },
+            {
+              "frame": 1.3125,
+              "value": 32.606
+            },
+            {
+              "frame": 1.375,
+              "value": 33.306
+            },
+            {
+              "frame": 1.4375,
+              "value": 32.839
+            },
+            {
+              "frame": 1.5,
+              "value": 31.673,
+              "curve": "constant"
+            },
+            {
+              "frame": 2.375,
+              "value": 31.44,
+              "curve": "constant"
+            },
+            {
+              "frame": 2.5625,
+              "value": 30.04
+            },
+            {
+              "frame": 2.625,
+              "value": 29.573
+            },
+            {
+              "frame": 2.6875,
+              "value": 30.04
+            },
+            {
+              "frame": 2.75,
+              "value": 34.705
+            },
+            {
+              "frame": 2.8125,
+              "value": 34.238
+            }
+          ]
+        }
+      }
+    }
+  },
+  "events": []
+}

@@ -1,0 +1,137 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "_073_walking_lennon",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 0.75,
+  "sample": 12,
+  "speed": 1,
+  "wrapMode": 2,
+  "curveData": {
+    "paths": {
+      "man": {
+        "comps": {
+          "cc.Sprite": {
+            "spriteFrame": [
+              {
+                "frame": 0,
+                "value": {
+                  "__uuid__": "c0feb79f-b95e-49ec-a838-29bfe4a85e35"
+                }
+              },
+              {
+                "frame": 0.08333333333333333,
+                "value": {
+                  "__uuid__": "0b25bdf3-f22e-48c5-85ae-e947db4a5d1e"
+                }
+              },
+              {
+                "frame": 0.16666666666666666,
+                "value": {
+                  "__uuid__": "853d4fac-8492-47da-9e8e-5eba70dbe5a9"
+                }
+              },
+              {
+                "frame": 0.25,
+                "value": {
+                  "__uuid__": "cf50f982-2e34-4612-94be-68cefe5bf1de"
+                }
+              },
+              {
+                "frame": 0.3333333333333333,
+                "value": {
+                  "__uuid__": "97962c04-0586-42ce-a75d-e1c4831b8cc2"
+                }
+              },
+              {
+                "frame": 0.4166666666666667,
+                "value": {
+                  "__uuid__": "fca0832e-5aaf-4910-9d96-d1a15e67860f"
+                }
+              },
+              {
+                "frame": 0.5,
+                "value": {
+                  "__uuid__": "7a00ab56-f33e-4910-8e26-dd8bbc8a8cdf"
+                }
+              },
+              {
+                "frame": 0.5833333333333334,
+                "value": {
+                  "__uuid__": "d0961c88-2f54-4c43-9a63-6f02e0f203cd"
+                }
+              },
+              {
+                "frame": 0.6666666666666666,
+                "value": {
+                  "__uuid__": "92b6674b-d2fa-46bc-b45e-0afcd4c0c1ea"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "collider": {
+        "props": {
+          "x": [
+            {
+              "frame": 0,
+              "value": -7.738
+            },
+            {
+              "frame": 0.08333333333333333,
+              "value": -8.205
+            },
+            {
+              "frame": 0.16666666666666666,
+              "value": -7.738
+            },
+            {
+              "frame": 0.25,
+              "value": -7.971
+            }
+          ],
+          "y": [
+            {
+              "frame": 0,
+              "value": 30.973
+            },
+            {
+              "frame": 0.08333333333333333,
+              "value": 33.539
+            },
+            {
+              "frame": 0.16666666666666666,
+              "value": 34.472
+            },
+            {
+              "frame": 0.25,
+              "value": 33.306
+            },
+            {
+              "frame": 0.3333333333333333,
+              "value": 30.274
+            },
+            {
+              "frame": 0.4166666666666667,
+              "value": 33.306
+            },
+            {
+              "frame": 0.5,
+              "value": 35.172
+            },
+            {
+              "frame": 0.5833333333333334,
+              "value": 33.073
+            },
+            {
+              "frame": 0.6666666666666666,
+              "value": 30.74
+            }
+          ]
+        }
+      }
+    }
+  },
+  "events": []
+}

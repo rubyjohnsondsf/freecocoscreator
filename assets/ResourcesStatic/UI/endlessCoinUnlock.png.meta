@@ -1,0 +1,36 @@
+{
+  "ver": "2.3.5",
+  "uuid": "28d5ad28-9d06-40ee-98ec-69c3e903bbc5",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 195,
+  "height": 57,
+  "platformSettings": {},
+  "subMetas": {
+    "endlessCoinUnlock": {
+      "ver": "1.0.4",
+      "uuid": "81f79f45-8ee0-4789-a1b0-eeec43a6e3f8",
+      "rawTextureUuid": "28d5ad28-9d06-40ee-98ec-69c3e903bbc5",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 195,
+      "height": 57,
+      "rawWidth": 195,
+      "rawHeight": 57,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}
